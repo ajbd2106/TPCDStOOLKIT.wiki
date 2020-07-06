@@ -27,16 +27,16 @@ Then run the following commands to clone the repo and build the tools:
 
 ## git clone https://github.com/gregrahn/tpcds-kit.git
 
-# Compile the toolkit
+### # Compile the toolkit
 
-# cd tpcds-kit/tools
-# make clean
-# make OS=MACOS
-# (platform can be 'macos' or 'linux').
+### # cd tpcds-kit/tools
+### # make clean
+### # make OS=MACOS
+### # (platform can be 'macos' or 'linux').
 
 
-# Using the TPC-DS tools
-## Generate the data.
+### # Using the TPC-DS tools
+### ## Generate the data.
 
 Data generation is done via dsdgen. See dsdgen -help for all options. If you do not run dsdgen from the tools/ directory then you will need to use the option -DISTRIBUTIONS /.../tpcds-kit/tools/tpcds.idx. The output directory (specified via the -DIR option) must exist prior to running dsdgen.
 
