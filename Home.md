@@ -8,6 +8,8 @@ This version is based on v2.10.0 and has been modified to:
 ### Linux
 Make sure the required development tools are installed:
 
+### MACOS
+brew install gcc make flex bison byacc
 ## Ubuntu:
 
 **sudo apt-get install gcc make flex bison byacc git**
